@@ -1,11 +1,5 @@
-```text
 pandas
 numpy
 matplotlib
-statsmodels
-scikit-learn
 jupyterlab
 ipykernel
-duckdb
-dowhy
-pytest
